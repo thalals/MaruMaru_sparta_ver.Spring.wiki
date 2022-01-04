@@ -4,15 +4,19 @@
 
 |기능         |Method|URL|Request|Response|
 |---------------|------|-----------|---------|---------|
-|게시글 조회 |GET|  /api/posts        |    페이징정보(QueryString)      | 게시글 List |
+|게시글 조회 |GET|  /api/posts        |    page,sorted-페이징정보(QueryString)      | post List dto |
 |게시글 작성 |POST|  /api/posts           |게시글 입력값(FormData) |      |
-|상세 조회  |GET|  /api/posts/detail     |           id(QueryString)    | 게시글 |
+|베스트 게시글 |GET|  /api/post-best           | |   best Dto   |
+|상세 조회  |GET|  /api/posts/detail     |           id(QueryString)    | post dto |
+|게시글 검색  |GET|  /api/posts/search|           keyword(QueryString)    | post List dto |
 |게시글 권한 확인 |GET|  /api/posts/check      | 게시글 입력값(FormData) |  |
 |게시글 수정 |PUT|  /api/posts/detail     | 게시글 입력값(FormData) |  |
 |게시글 삭제 |DELETE| /api/posts/detai    | id(QueryString)      |         |
 |댓글 작성 |POST|  /api/posts/comment    |  userId , id         |         |
 |댓글 삭제 |DELETE|  /api/posts/comment | userId , id |         |
 |댓글 수정 |PUT| /api/posts/comment  | 수정 값, id |           |
+|좋아요 생성,삭제|POST|  /api/posts/like |  userId , post         |         |
+|좋아요 유저확인|GET|  /api/posts/like |  userId , id|   Boolean      |
 
 
 
