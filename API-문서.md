@@ -43,6 +43,12 @@
 |Meet 댓글 삭제 |DELETE|  /api/meet/comment/{id} | userId |           |
 |Meet 댓글 수정 |PUT|  /api/meet/comment    | 수정 값 |           |
 
+### Map 기능
+
+|기능         |Method|URL|Request|Response|
+|---------------|------|-----------|---------|---------|
+|Map 게시글 좌표 조회 |GET|  /MapCoordinate/{id}|  Meet_idx    | Meet 게시글 주소|
+
 
 ### User 기능
 
