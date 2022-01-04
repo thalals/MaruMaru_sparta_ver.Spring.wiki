@@ -4,15 +4,15 @@
 
 |기능         |Method|URL|Request|Response|
 |---------------|------|-----------|---------|---------|
-|게시글 조회 |GET|  /post-list        |          | Meet 게시글 List |
-|게시글 작성 |POST|  /posts           |게시글 입력값(FormData) |      |
-|상세 조회  |GET|  /posts/detail     |           id(QueryString)    | 게시글 |
-|게시글 권한 확인 |GET|  /posts/check      | 게시글 입력값(FormData) |  |
-|게시글 수정 |PUT|  /posts/detail     | 게시글 입력값(FormData) |  |
-|게시글 삭제 |DELETE| /posts/detai    | id(QueryString)      |         |
-|댓글 작성 |POST|  /posts/comment    |  userId , id         |         |
-|댓글 삭제 |DELETE|  /posts/comment | userId , id |         |
-|댓글 수정 |PUT| /posts/comment  | 수정 값, id |           |
+|게시글 조회 |GET|  /api/posts        |    페이징정보(QueryString)      | 게시글 List |
+|게시글 작성 |POST|  /api/posts           |게시글 입력값(FormData) |      |
+|상세 조회  |GET|  /api/posts/detail     |           id(QueryString)    | 게시글 |
+|게시글 권한 확인 |GET|  /api/posts/check      | 게시글 입력값(FormData) |  |
+|게시글 수정 |PUT|  /api/posts/detail     | 게시글 입력값(FormData) |  |
+|게시글 삭제 |DELETE| /api/posts/detai    | id(QueryString)      |         |
+|댓글 작성 |POST|  /api/posts/comment    |  userId , id         |         |
+|댓글 삭제 |DELETE|  /api/posts/comment | userId , id |         |
+|댓글 수정 |PUT| /api/posts/comment  | 수정 값, id |           |
 
 
 
