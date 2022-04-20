@@ -51,7 +51,7 @@
 
 |기능         |Method|URL|Request|Response|
 |---------------|------|-----------|---------|---------|
-|Map 게시글 좌표 조회 |GET|  /MapCoordinate/{id}|  Meet_idx    | Meet 게시글 주소|
+|Map 게시글 좌표 조회 |GET|  /mapCoordinate/{id}|  Meet_idx    | Meet 게시글 주소|
 
 
 ### User 기능
